@@ -1,6 +1,7 @@
-# 测试报告（Test Report）
+﻿# 测试报告（Test Report）
 
-> 对应代码版本：公开主仓库第 629 批（2026-12-16）。本报告的**数字来自真实运行**；
+> 对应代码版本：私有主仓库第 629 批（2026-12-16）。
+> 本仓库附带的 [docs/ci-workflow.yml](docs/ci-workflow.yml) 是**原私有仓库的 CI 配置**，仅供阅读；因本仓库是代码节选，工作流不在本仓库运行。本报告的**数字来自真实运行**；
 > 展示仓库只节选了部分代码与测试，**全部测试在私有主仓库运行**，不能在本仓库直接复跑。
 
 ## 一、总览
@@ -57,7 +58,7 @@
 - `check_md_links.py`：README 与 docs 的相对链接/图片必须存在；
 - CI 另有：Django `check`、`makemigrations --check --dry-run`、`npm run check`、构建、`pip-audit`、`npm audit --omit=dev --audit-level=high`。
 
-## 三、CI 工作流（`.github/workflows/ci.yml`）
+## 三、CI 工作流（`docs/ci-workflow.yml`）
 
 | Job | 步骤 |
 |---|---|

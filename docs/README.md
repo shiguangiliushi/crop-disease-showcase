@@ -1,4 +1,4 @@
-# 文档索引
+﻿# 文档索引
 
 本目录是「智能农作物叶片病虫害识别系统」的技术文档（公开展示版）。完整运行与运维文档不随本仓库分发。
 
@@ -20,6 +20,7 @@
 | [model/data-gap.md](model/data-gap.md) | 缺口病害训练数据盘点（27 类的可拍性与采集量估算）| 模型规划 |
 | [model/pilot-annotation.md](model/pilot-annotation.md) | 试点 6 类采集与标注规范 | 标注 |
 | [image-provenance.md](image-provenance.md) · [image-provenance-audit.md](image-provenance-audit.md) · [image-map.csv](image-map.csv) | 词条配图来源、授权口径、38 张旧图逐条核对与替换清单 | 合规 |
+| [ci-workflow.yml](ci-workflow.yml) | 原私有主仓库的 CI 配置（三 job：后端/前端/文档）——仅供阅读，不在本仓库运行 |
 | [code-map.md](code-map.md) | 代码导览：本仓库节选了哪些代码、阅读顺序、省略了什么 | 读代码前 |
 
 其它根目录文档：

@@ -67,7 +67,7 @@
 - **媒体隐私**：识别图、反馈图、助手图等私有媒体使用 **HMAC 签名 URL**（默认 1 小时）；无签名 403/404；`SignedMediaStorage` 自动签名，前端统一规范化。
 - **反滥用**：图片验证码 + 登录失败锁定 + 双层限流（Nginx 精确限速 + DRF 作用域限速）+ 游客配额按 DB 原子扣减（不依赖进程内缓存）。
 - **移动端工程化**：uni-app 覆盖登录/识别/结果/历史/我的/反馈/通知等；离线队列 + 弱网重试；图片压缩与上传约束；条件编译处理 App 专属"服务器地址"。
-- **端到端质量**：后端 1677 测试 / 前端 290 测试 / E2E 10 个 spec；CI 三 job（后端、前端、文档门禁）见 [TEST_REPORT.md](TEST_REPORT.md)。
+- **端到端质量**：后端 1677 测试 / 前端 290 测试 / E2E 10 个 spec；CI 三 job（后端、前端、文档门禁；配置见 [docs/ci-workflow.yml](docs/ci-workflow.yml)，在原私有主仓库运行）见 [TEST_REPORT.md](TEST_REPORT.md)。
 
 ## 仓库结构
 
@@ -87,14 +87,15 @@ crop-disease-showcase/
 │   ├── rbac.md / authz-test-matrix.md   角色权限与越权测试矩阵
 │   ├── knowledge-base.md     知识库入库与校验
 │   ├── guest-trial.md        游客试用方案
-│   └── model/                开放词汇探索 / 数据缺口盘点 / 采集标注规范
+│   ├── model/                开放词汇探索 / 数据缺口盘点 / 采集标注规范
+│   └── ci-workflow.yml       原私有仓库 CI 配置（仅供参考，不在此仓库运行）
 ├── backend/                  关键后端代码（Django，节选）
 │   ├── crop_disease_backend/ 设置与路由
 │   └── api/                  模型、序列化器、视图、AI 服务、助手、鉴权、媒体签名、命令与测试节选
 ├── frontend/                 关键前端代码（Vue 3 + Element Plus，节选）
 ├── mobile-uni/               uni-app 移动端（H5 / 小程序 / App，节选）
 ├── ros2_ws/                  ROS 2 检测节点
-└── .github/workflows/ci.yml  完整 CI 工作流（三 job）
+└── TEST_REPORT.md · NOTICE.md · LICENSE
 ```
 
 > 入口文件与阅读顺序、哪些代码被省略（迁移、权重、管理命令全量、内部工具等）见 [docs/code-map.md](docs/code-map.md)。
