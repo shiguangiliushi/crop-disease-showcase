@@ -1,0 +1,20 @@
+# 统一 LF 行尾，避免跨平台 CRLF 噪音
+* text=auto eol=lf
+
+# 二进制资源
+*.webp binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.ico binary
+
+# 文本类
+*.svg text
+*.md text
+*.py text
+*.js text
+*.vue text
+*.ts text
+*.json text
+*.yml text
+*.yaml text

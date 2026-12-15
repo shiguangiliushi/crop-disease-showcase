@@ -1,0 +1,27 @@
+# 公开展示仓库不收录的内容
+.env
+.env.*
+!.env.example
+!*.env.example
+*.sqlite3
+*.sqlite3.*
+*.pt
+*.pth
+*.onnx
+*.pem
+*.key
+*.crt
+backend/media/
+backups/
+logs/
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+dist/
+coverage/
+.coverage
+htmlcov/
+.DS_Store
+Thumbs.db
