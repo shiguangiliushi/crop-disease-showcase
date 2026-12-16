@@ -1,8 +1,8 @@
-﻿# 代码导览（Code Map）
+# 代码导览（Code Map）
 
-> 本仓库是**阅读型 showcase**：从私有主仓库节选了最能说明设计的模块与代表性测试。
+> 本仓库是**阅读型 showcase**：从完整主仓库节选了最能说明设计的模块与代表性测试。
 > 不是完整可运行工程——缺权重、迁移、媒体、真实配置与部分前端资源；依赖也未全量引入。
-> 完整测试与 CI 在私有主仓库运行（数字见 [TEST_REPORT.md](../TEST_REPORT.md)）。
+> 完整测试与 CI 在完整主仓库运行（数字见 [TEST_REPORT.md](../TEST_REPORT.md)）。
 
 ## 1. 建议阅读顺序
 
@@ -73,4 +73,4 @@
 
 ## 6. 想复现完整运行需要什么
 
-私有主仓库额外包含：模型权重（`best_plantdoc17.pt` 等，不在 git）、`api/migrations/`、完整 `api/` 与 `frontend/src/`、`mobile/`、`public/` 静态资源、测试数据生成与部署配置。若需本地跑通，按私有仓库的部署文档准备环境变量与权重，并执行迁移与数据初始化命令。
+完整主仓库额外包含：模型权重（`api/newmodels/best.pt` 随主仓库；`best_plantdoc17.pt` 等不在 git）、`api/migrations/`、完整 `api/` 与 `frontend/src/`、`mobile/`、`public/` 静态资源、测试数据生成与部署配置。若需本地跑通，按私有仓库的部署文档准备环境变量与权重，并执行迁移与数据初始化命令。

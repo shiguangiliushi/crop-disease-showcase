@@ -1,8 +1,8 @@
-﻿# 测试报告（Test Report）
+# 测试报告（Test Report）
 
-> 对应代码版本：私有主仓库第 629 批（2026-12-16）。
-> 本仓库附带的 [docs/ci-workflow.yml](docs/ci-workflow.yml) 是**原私有仓库的 CI 配置**，仅供阅读；因本仓库是代码节选，工作流不在本仓库运行。本报告的**数字来自真实运行**；
-> 展示仓库只节选了部分代码与测试，**全部测试在私有主仓库运行**，不能在本仓库直接复跑。
+> 对应代码版本：主仓库第 629 批（2026-12-16）。
+> 本仓库附带的 [docs/ci-workflow.yml](docs/ci-workflow.yml) 是**完整主仓库的 CI 配置**，仅供阅读；因本仓库是代码节选，工作流不在本仓库运行。完整源码与 CI 见 [crop-disease-system](https://github.com/shiguangiliushi/crop-disease-system)。本报告的**数字来自真实运行**；
+> 展示仓库只节选了部分代码与测试，**全部测试在完整主仓库运行**，不能在本仓库直接复跑。
 
 ## 一、总览
 
@@ -66,9 +66,9 @@
 | **前端 · 规范 + i18n + 单元测试 + 构建** | `npm ci` → `npm audit --omit=dev --audit-level=high` → `npm run check` → `npx vitest run` → `npm run build` |
 | **文档 · 行尾与相对链接** | `check_line_endings.py` → `check_md_links.py` |
 
-CI 在私有主仓库的 Actions 上运行；本仓库节选了该工作流文件，便于阅读质量门禁设计。
+CI 在完整主仓库的 Actions 上运行；本仓库节选了该工作流文件，便于阅读质量门禁设计。
 
-## 四、复现方法（私有主仓库）
+## 四、复现方法（完整主仓库）
 
 ```bash
 # 后端全量测试
